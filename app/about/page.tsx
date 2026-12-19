@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 
 export default function AboutPage() {
   return (
@@ -6,6 +7,20 @@ export default function AboutPage() {
       <Link className="back" href="/">← Home</Link>
 
       <h1>About</h1>
+
+      <p>Jay Pendleton</p>
+
+     { /* <Image
+      src=""
+      alt="photo of jay"
+      width={300}
+      height={400}
+      style={{
+        borderRadius:"12px",
+        objectFit: "cover",
+      }}
+
+      */}
 
       {/* <p className="page-description">
        I am a Data Analyst, Developer, and Integration Solutions Lead with experience building and supporting 

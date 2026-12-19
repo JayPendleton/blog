@@ -92,6 +92,7 @@ button {
   color: var(--faint);
   font-size: 13px;
   font-weight: 600;
+  background-color: #00FF41;
   text-transform: uppercase;
   letter-spacing: 0.08em;
 }

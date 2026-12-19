@@ -60,15 +60,7 @@ export default function HomePage() {
           </p>
         </div>
 
-        {/* <aside className="side-note">
-          <p>
-            I am Jay. I work on software, systems, finance habits, life design,
-            and tools that help people make better decisions.
-          </p>
-          <p>
-            This site is a public notebook for what I am building and learning.
-          </p>
-        </aside> */}
+        
       </section>
 
 
