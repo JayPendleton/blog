@@ -11,11 +11,38 @@ export const content: ContentItem[] = [
   
   {
     slug: "instagram-is-not-for-you",
-    title: "Instagram Is Not For You",
+    title: "Part 1: Instagram Is Not for You",
     year: "Dec 20th, 2026",
     section: "blog",
     description:
       "Our observable behavior does not always reflect what we value.",
+      },
+
+      {
+    slug: "why-does-everything-on-instagram-feel-the-same",
+    title: "Part 2: Why Does Everything on Instagram Feel the Same?",
+    year: "Dec 20th, 2026",
+    section: "blog",
+    description:
+      "Familiarity, recommendation feedback loops, and creator incentives can influence cultural expression.",
+      },
+
+      {
+    slug: "instagram-is-working-as-designed",
+    title: "Part 3: Instagram Is Working as Designed",
+    year: "Dec 20th, 2026",
+    section: "blog",
+    description:
+      "Engagement and visibility are useful indicators, but they do not fully capture the meaning or value of an interaction.",
+      },
+
+      {
+    slug: "discovery-is-not-the-same-as-serendipity",
+    title: "Part 4: Discovery Is Not the Same as Serendipity",
+    year: "Dec 20th, 2026",
+    section: "blog",
+    description:
+      "What algorithms can predict, what they may overlook, and the value of unexpected experiences.",
       },
 
    {
