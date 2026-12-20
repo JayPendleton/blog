@@ -10,12 +10,12 @@ export const content: ContentItem[] = [
 
   
   {
-    slug: "personal-operating-system",
+    slug: "instagram-is-not-for-you",
     title: "Personal Operating System",
-    year: "2026",
+    year: "Dec 20th, 2026",
     section: "blog",
     description:
-      "Coming soon. Building software that decides, prioritizes, and supports execution instead of only tracking information.",
+      "Our observable behavior does not always reflect what we value.",
       },
 
    {

@@ -1,0 +1,47 @@
+.feedback-loop {
+  --loop-accent: #648eac;
+
+  width: 100%;
+  max-width: 600px;
+  margin: 2rem auto;
+  font-family: inherit;
+}
+
+.feedback-loop__diagram {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.feedback-loop__connection,
+.feedback-loop__arrowhead {
+  fill: none;
+  stroke: var(--loop-accent);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.feedback-loop__label {
+  fill: currentColor;
+  font-size: 15px;
+  font-weight: 400;
+  text-anchor: middle;
+}
+
+.feedback-loop__center {
+  fill: currentColor;
+  font-size: 19px;
+  font-weight: 500;
+  text-anchor: middle;
+  letter-spacing: -0.5px;
+}
+
+.feedback-loop figcaption {
+  max-width: 440px;
+  margin: 0 auto;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  text-align: center;
+  opacity: 0.65;
+}
