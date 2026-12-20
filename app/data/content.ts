@@ -11,7 +11,7 @@ export const content: ContentItem[] = [
   
   {
     slug: "instagram-is-not-for-you",
-    title: "Personal Operating System",
+    title: "Instagram Is Not For You",
     year: "Dec 20th, 2026",
     section: "blog",
     description:
