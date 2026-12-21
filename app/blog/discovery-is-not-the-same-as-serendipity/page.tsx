@@ -158,7 +158,7 @@ New interests
 <p>An unfamiliar idea may not immediately capture your attention. An intellectually challenging argument might require patience. An unconventional creative expression may not generate the same immediate response as something familiar.
 But that does not make these experiences less valuable.
 Some of the most meaningful experiences in our lives are things we would not have known to ask for. <br/>
-<b>Now, I want to know:How can a system that learns from who you have been fully account for who you have the potential to become?</b>
+<b>Now, I want to know: How can a system that learns from who you have been fully account for who you have the potential to become?</b>
 
 </p>
 
