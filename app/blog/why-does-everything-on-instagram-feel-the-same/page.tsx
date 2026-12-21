@@ -18,6 +18,43 @@ Instagram offers a vast amount of content, yet scrolling through it can sometime
 This may not simply reflect a lack of creativity. It may also reflect the relationship between human psychology and the incentives that shape what becomes visible.
 </p>
 
+
+<svg
+xmlns="http://www.w3.org/2000/svg"
+viewBox="0 0 340 100"
+width="340"
+role="img"
+aria-label="Control C and Control V"
+>
+{["C", "V"].map((key, i) => (
+<g key={key} transform={`translate(${i * 180 + 5}, 20)`}>
+<rect y="4" width="76" height="56" rx="8"
+fill="#b5b5b5" />
+<rect width="76" height="56" rx="8"
+fill="#f5f5f5" stroke="#b5b5b5" />
+<text x="38" y="34" textAnchor="middle"
+fontSize="19" fontFamily="Arial" fill="#333">
+Ctrl
+</text>
+
+<text x="90" y="34" textAnchor="middle"
+fontSize="18" fill="currentColor">
++
+</text>
+
+<rect x="104" y="4" width="46" height="56"
+rx="8" fill="#b5b5b5" />
+<rect x="104" width="46" height="56"
+rx="8" fill="#f5f5f5" stroke="#b5b5b5" />
+<text x="127" y="35" textAnchor="middle"
+fontSize="22" fontFamily="Arial" fill="#333">
+{key}
+</text>
+</g>
+))}
+</svg>
+
+
 <h3>The psychology of familiarity</h3>
 
 <p>
@@ -44,6 +81,7 @@ It becomes difficult to separate independent preferences from algorithmically in
 </p>
 
 <h3>The economics of being yourself</h3>
+
 
 <p>
 Let's look at this from the perspective of a creator.
