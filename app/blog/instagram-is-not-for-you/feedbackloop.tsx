@@ -121,7 +121,7 @@ style={{
 textAlign: "center",
 fontSize: "0.875rem",
 lineHeight: 1.6,
-opacity: 0.65,
+opacity: 1,
 }}
 >
 The environment in which you make those

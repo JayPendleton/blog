@@ -6,8 +6,8 @@ const BLUE = "#4823ED";
 const GREEN = "#00FF41";
 
 export default function CreativeCompass() {
-const [novelty, setNovelty] = useState(72);
-const [value, setValue] = useState(78);
+const [novelty, setNovelty] = useState(50);
+const [value, setValue] = useState(50);
 
 const noveltyId = useId();
 const valueId = useId();

@@ -29,7 +29,11 @@ Instagram's greatest contradiction is that the very behaviors we criticize are t
 
 
 <h3>You have told the algorithm what you like, but not necessarily what you value</h3>
-<p>Adam Mosseri, head of Instagram, discussed how the platform determines what we see in his September 2026 ranking series. 
+<p>Adam Mosseri, head of Instagram, discussed how the platform determines what we see in his <a
+            href="https://www.instagram.com/p/Dc1CcoYgZD_/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >September 2026 ranking series. </a>
 He explained that Instagram uses ranking systems to help people find content they are likely to value while creating opportunities for creators to reach audiences. 
 These systems consider engagement alongside factors such as originality, recency, and increasingly sophisticated AI models that predict what users may find relevant.
 The system learns from our behavior. However, behavior is not always an accurate representation of intention, nor is attention really evidence of value.

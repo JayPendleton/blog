@@ -15,7 +15,7 @@ export default function TwoTwoFive() {
        
 <p>The same morning routines. The same aesthetics. The same conversations. The same video structures. The same carefully curated expressions of individuality.
 Instagram offers a vast amount of content, yet scrolling through it can sometimes feel like watching different people reproduce variations of the same idea.
-This may not simply reflect a lack of creativity. It may also reflect the relationship between human psychology and the incentives that shape what becomes visible.
+This may not reflect a lack of creativity. It may reflect the relationship between human psychology and the incentives that shape what becomes visible.
 </p>
 
 
@@ -60,7 +60,11 @@ fontSize="22" fontFamily="Arial" fill="#333">
 <p>
     There are psychological theories that help explain why familiar content can be appealing.
 Processing fluency describes the ease with which we process information.
-Research by Reber, Schwarz, and Winkielman connects easier processing with more favorable aesthetic judgments. 
+<a
+        href="https://pubmed.ncbi.nlm.nih.gov/15582859/"
+        target="_blank"
+        rel="noopener noreferrer"
+      > Research </a>by Reber, Schwarz, and Winkielman connects easier processing with more favorable aesthetic judgments. 
 Relatedly, Robert Zajonc's research on the mere-exposure effect demonstrated how repeated exposure can increase favorable attitudes toward a stimulus. 
 What happens when you mentally calculate 1 + 1?
 What happens when you mentally calculate 7 × 56?
@@ -70,11 +74,15 @@ A get-ready-with-me video offers a recognizable structure.
 An unboxing video establishes an immediate expectation. 
 A morning routine provides familiarity with just enough variation to sustain curiosity. We still encounter variation, 
 but often within the comfort of something we already understand. There is nothing wrong with enjoying familiar content. 
-The concern is when systems that predict engagement repeatedly favor recognizable patterns, potentially narrowing the variety of ideas and creative expressions that receive attention.
+Even so, I question whether systems designed to predict engagement exhibit a bias toward recognizable patterns, potentially narrowing the variety of ideas and creative expressions that receive attention.
 </p>
 
 <p>
-Research on algorithmic confounding offers a relevant perspective. In a 2018 study, Chaney, Stewart, and Engelhardt used simulations to demonstrate how recommendation feedback loops can homogenize user behavior without increasing utility. 
+Research on algorithmic confounding offers a relevant perspective. In a  <a
+        href="https://arxiv.org/abs/1710.11214v2"
+        target="_blank"
+        rel="noopener noreferrer"
+      >2018 study</a>, Chaney, Stewart, and Engelhardt used simulations to demonstrate how recommendation feedback loops can homogenize user behavior without increasing utility. 
 Although their findings do not establish the same outcome across Instagram, they illustrate an important risk in recommendation systems. 
 It becomes difficult to separate independent preferences from algorithmically influenced one when systems learn from behavior that their own recommendations have helped shape.
 
@@ -100,8 +108,8 @@ The result can be a form of algorithmic conformity, in which creative decisions 
 <p>
 There is a difference between owning content and originating an idea. 
 You can film your own video, write your own caption, and create your own photographs while reproducing someone else's aesthetic, structure, or ideas.
-The content is technically be yours but isn't original.
-When visibility influences commercial opportunities, the pressure to conform becomes more than a psychological experience. It becomes an economic consideration.
+The content is technically yours but isn't original.
+When visibility influences commercial opportunities, the pressure to conform becomes more than a psychological experience; it becomes an economic calculation.
 We tell creators to be authentic while encouraging them to participate in an environment where authenticity is continuously evaluated through measurable responses.
 
 

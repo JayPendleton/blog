@@ -15,7 +15,8 @@ export default function TwoTwoFive() {
       <h1>Part 4: Discovery Is Not the Same as Serendipity</h1>
 
 <p>
-    Instagram is capable of introducing us to creators, ideas, and communities we might never have encountered otherwise. But it lacks serendipity. Serendipity involves encountering something unexpectedly valuable, often something we did not know to seek.
+    Instagram is capable of introducing us to creators, ideas, and communities we might never have encountered otherwise. 
+    Yet it lacks serendipity discovery. Serendipity involves encountering something unexpectedly valuable, often something we did not know to seek.
 Think about walking into a bookstore and discovering a subject you had never considered exploring. Meeting someone whose perspective changes how you understand an issue. Encountering a piece of art that introduces you to an unfamiliar creative tradition.
 These experiences can expand the boundaries of what we know, appreciate, and imagine for ourselves.
 Let's compare the difference between discovering another creator who produces content similar to what you already consume and encountering an idea that challenges your existing perspective.
@@ -149,7 +150,7 @@ New interests
 </svg>
 
 <p>Recommendation systems reflect an imbalance between predicting relevance and creating opportunities for serendipitous discovery. 
-    <a href="https://arxiv.org/abs/1710.11214v2" target="_blank" rel="noopener noreferrer"> Research by Chaney, Stewart, and Engelhardt</a> demonstrates how recommendation feedback loops can homogenize user behavior without necessarily increasing utility. 
+    <a href="https://arxiv.org/abs/1710.11214v2" target="_blank" rel="noopener noreferrer"> Research </a>by Chaney, Stewart, and Engelhardt demonstrates how recommendation feedback loops can homogenize user behavior without necessarily increasing utility. 
     Although the study does not establish these effects specifically for Instagram, it illustrates how algorithmic predictions can influence the diversity of what people encounter.</p>
 
 </p>
@@ -162,8 +163,7 @@ Some of the most meaningful experiences in our lives are things we would not hav
 </p>
 
 <h3>Reconsider how you show up</h3>
-<p>I do not think the solution is necessarily to stop using Instagram.
-Nor should we dismiss the meaningful connections, creative opportunities, and discoveries that the platform has made possible.
+<p>I don't think the solution is to stop using Instagram or dismiss the meaningful connections, creative opportunities, and discoveries that the platform has made possible.
 I do think we should become more conscious of our participation in it.
 Understanding how a platform influences what we encounter is one thing. Recognizing how those influences shape what we create, consume, and soon value is another.
 Before posting or engaging with something, consider: <br/>
