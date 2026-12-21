@@ -11,7 +11,7 @@ export const content: ContentItem[] = [
   
   {
     slug: "instagram-is-not-for-you",
-    title: "Part 1: Instagram Is Not for You",
+    title: "IG Part 1: Instagram Is Not for You",
     year: "Dec 20th, 2026",
     section: "blog",
     description:
@@ -20,7 +20,7 @@ export const content: ContentItem[] = [
 
       {
     slug: "why-does-everything-on-instagram-feel-the-same",
-    title: "Part 2: Why Does Everything on Instagram Feel the Same?",
+    title: "IG Part 2: Why Does Everything on Instagram Feel the Same?",
     year: "Dec 20th, 2026",
     section: "blog",
     description:
@@ -29,7 +29,7 @@ export const content: ContentItem[] = [
 
       {
     slug: "instagram-is-working-as-designed",
-    title: "Part 3: Instagram Is Working as Designed",
+    title: "IG Part 3: Instagram Is Working as Designed",
     year: "Dec 20th, 2026",
     section: "blog",
     description:
@@ -38,7 +38,7 @@ export const content: ContentItem[] = [
 
       {
     slug: "discovery-is-not-the-same-as-serendipity",
-    title: "Part 4: Discovery Is Not the Same as Serendipity",
+    title: "IG Part 4: Discovery Is Not the Same as Serendipity",
     year: "Dec 20th, 2026",
     section: "blog",
     description:
