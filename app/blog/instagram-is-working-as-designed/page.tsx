@@ -23,7 +23,7 @@ A decline in visible engagement may affect a creator's reach, commercial opportu
 There are several possible explanations for changes in reach, and the numbers themselves do not identify which explanation applies.
 Visibility tells us something about distribution.
 Engagement tells us something about behavior.
-Neither necessarily tells us the full value of an interaction.
+Neither tells us the full value of an interaction.
 
 </p>
 
