@@ -1,0 +1,182 @@
+.subscribe-wrapper {
+    position: relative;
+    margin: 0;
+    padding: 0;
+text-align: center;
+}
+
+/* Main subscribe button */
+
+.subscribe-trigger {
+background: #ffffff;
+color: #000000;
+border: 1px solid #111;
+padding: 12px 26px;
+font-family: inherit;
+font-size: 14px;
+font-weight: 500;
+cursor: pointer;
+transition: all 0.2s ease;
+}
+
+.subscribe-trigger:hover {
+background: #646363;
+}
+
+/* Popup background */
+
+.subscribe-modal::backdrop {
+background: rgba(0, 0, 0, 0.55);
+backdrop-filter: blur(4px);
+}
+
+/* Popup window */
+
+.subscribe-modal {
+position: fixed;
+inset: 0;
+margin: auto;
+padding: 0;
+border: none;
+border-radius: 12px;
+width: min(420px, calc(100% - 32px));
+max-height: 90dvh;
+background: #fff;
+color: #111;
+box-shadow: 0 20px 80px rgba(0, 0, 0, 0.2);
+}
+
+.subscribe-modal[open] {
+animation: subscribeFadeIn 0.25s ease;
+}
+
+.subscribe-modal-content {
+position: relative;
+padding: 40px 30px;
+text-align: left;
+}
+
+/* Close button */
+
+.subscribe-close {
+position: absolute;
+top: 12px;
+right: 16px;
+background: transparent;
+border: none;
+color: #777;
+font-size: 28px;
+cursor: pointer;
+}
+
+.subscribe-close:hover {
+color: #111;
+}
+
+/* Typography */
+
+.subscribe-label {
+font-size: 10px;
+letter-spacing: 3px;
+font-weight: 600;
+color: #777;
+}
+
+.subscribe-modal h2 {
+font-size: 32px;
+font-weight: 500;
+margin: 18px 0 12px;
+letter-spacing: -1px;
+}
+
+.subscribe-description {
+font-size: 14px;
+line-height: 1.7;
+color: #666;
+margin-bottom: 24px;
+}
+
+/* Email form */
+
+.subscribe-form {
+display: flex;
+flex-direction: column;
+gap: 12px;
+}
+
+.subscribe-form input {
+width: 100%;
+padding: 14px;
+box-sizing: border-box;
+border: 1px solid #ccc;
+border-radius: 4px;
+background: #fff;
+color: #111;
+font-family: inherit;
+font-size: 14px;
+}
+
+.subscribe-form input:focus {
+outline: 2px solid #111;
+outline-offset: 2px;
+}
+
+.subscribe-submit {
+width: 100%;
+padding: 14px;
+background: #111;
+color: #fff;
+border: none;
+border-radius: 4px;
+font-family: inherit;
+font-size: 14px;
+cursor: pointer;
+transition: background 0.2s ease;
+}
+
+.subscribe-submit:hover {
+background: #333;
+}
+
+/* Footer and confirmation */
+
+.subscribe-note {
+display: block;
+margin-top: 18px;
+color: #888;
+font-size: 11px;
+text-align: center;
+}
+
+.subscribe-success {
+    position:absolute;
+    top: 100%;
+    right: 0;
+    width: 240;
+margin-top: 10px;
+color: #438052;
+font-size: 12px;
+text-align: right;
+animation: subscribeFadeIn 0.3s ease;
+}
+
+/* Animation */
+
+@keyframes subscribeFadeIn {
+from {
+opacity: 0;
+transform: translateY(8px);
+}
+
+to {
+opacity: 1;
+transform: translateY(0);
+}
+}
+
+@media (prefers-reduced-motion: reduce) {
+.subscribe-modal[open],
+.subscribe-success {
+animation: none;
+}
+}

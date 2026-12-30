@@ -5,7 +5,7 @@ import "../blog.css";
 export default function TwoTwoFive() {
   return (
     <article className="blog-post">
-       <Link className="back" href="/">← Home</Link>
+       {/* <Link className="back" href="/">← Home</Link> */}
 
       <h1>2 + 2 = 5</h1>
 

@@ -9,7 +9,7 @@ import CreativeCompass from "./creativecompass";
 export default function TwoTwoFive() {
   return (
     <article className="blog-post">
-       <Link className="back" href="/">← Home</Link>
+       {/* <Link className="back" href="/">← Home</Link> */}
 
 
       <h1>Part 4: Discovery Is Not the Same as Serendipity</h1>

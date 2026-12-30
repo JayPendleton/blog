@@ -119,18 +119,18 @@ export const content: ContentItem[] = [
     slug: "brain-studio",
     title: "BrainSTUDIO",
     year: "June 29th, 2026",
-    section: "projects",
+    section: "blog",
     description:
       "Taking real research papers and creating research briefs that provides insights and connects market trends.",
   },
-  {
-    slug: "proof-album",
-    title: "Proof Album",
-    year: "2026",
-    section: "projects",
-    description:
-      "Coming soon. A memory layer for capturing visible evidence of progress, receipts, work, and personal wins.",
-  },
+  // {
+  //   slug: "proof-album",
+  //   title: "Proof Album",
+  //   year: "2026",
+  //   section: "projects",
+  //   description:
+  //     "Coming soon. A memory layer for capturing visible evidence of progress, receipts, work, and personal wins.",
+  // },
   // {
   //   slug: "soft-software",
   //   title: "Soft Software",

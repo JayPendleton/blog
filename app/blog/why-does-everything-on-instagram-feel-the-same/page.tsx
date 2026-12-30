@@ -6,7 +6,7 @@ import "../blog.css";
 export default function TwoTwoFive() {
   return (
     <article className="blog-post">
-       <Link className="back" href="/">← Home</Link>
+       {/* <Link className="back" href="/">← Home</Link> */}
 
 
 

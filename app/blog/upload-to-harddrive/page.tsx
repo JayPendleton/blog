@@ -5,7 +5,7 @@ import "../blog.css";
 export default function ExternalHarddrive() {
   return (
     <article className="blog-post">
-       <Link className="back" href="/">← Home</Link>
+       {/* <Link className="back" href="/">← Home</Link> */}
 
 <h1>How to Transfer Files from iCloud to an External Hard Drive</h1>
 

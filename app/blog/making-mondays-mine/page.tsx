@@ -5,7 +5,7 @@ import "../blog.css";
 export default function MakingMondaysMine() {
   return (
     <article className="blog-post">
-       <Link className="back" href="/">← Home</Link>
+       {/* <Link className="back" href="/">← Home</Link> */}
 
       <h1>Making Mondays Mine</h1>
 

@@ -10,7 +10,7 @@ import FeedbackLoop from "./feedbackloop";
 export default function TwoTwoFive() {
   return (
     <article className="blog-post">
-       <Link className="back" href="/">← Home</Link>
+       {/* <Link className="back" href="/">← Home</Link> */}
 
 
 
@@ -77,10 +77,11 @@ At what point does an algorithm stop reflecting our interests and begin particip
 Our preferences do not develop in isolation. An aesthetic, lifestyle, product, or perspective may become increasingly appealing through repeated exposure, gradually influencing what we consider desirable, familiar, or even representative of our identity.
 This challenges the assumption that having choices means exercising complete independence over them.
 We may be in control of the clicks, but not entirely of the curiosity behind them. The algorithm responds to our interests AND helps shape them.
+</p>
+
 
 <h3>Sources & further reading</h3>
 
-</p>
       <ol>
         <li>
           <a

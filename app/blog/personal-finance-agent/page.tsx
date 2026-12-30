@@ -5,7 +5,7 @@ import "../blog.css";
 export default function FinancialAgent() {
   return (
     <article className="blog-post">
-       <Link className="back" href="/">← Home</Link>
+       {/* <Link className="back" href="/">← Home</Link> */}
 
 <h1>Personal Finance Agent with Copilot Studio</h1>
 

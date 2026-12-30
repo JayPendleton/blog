@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { content, sections } from "./data/content";
+import { FaInstagram } from "react-icons/fa";
 import "./globals.css";
 
 function SectionIndex({
@@ -38,7 +39,7 @@ export default function HomePage() {
 
         <nav className="nav" aria-label="Main navigation">
 
-          <a href="https://www.instagram.com/jaymayvary/">Instagram</a>
+          <a href="https://www.instagram.com/jaymayvary/"><FaInstagram size={26} /></a>
           <a href="#blog">Blog</a>
           <a href="#projects">Projects</a>
           <a href="#notes">Notes</a>
