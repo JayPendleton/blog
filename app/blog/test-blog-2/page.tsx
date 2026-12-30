@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import "../blog.css";
 
-export default function FinancialAgent() {
+export default function TestBlog() {
   return (
     <article className="blog-post">
        {/* <Link className="back" href="/">← Home</Link> */}

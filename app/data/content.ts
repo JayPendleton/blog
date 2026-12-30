@@ -9,7 +9,7 @@ export type ContentItem = {
 export const content: ContentItem[] = [
 
   {
-    slug: "test-blog",
+    slug: "test-blog-2",
     title: "test",
     year: "Dec 30th, 2026",
     section: "blog",
