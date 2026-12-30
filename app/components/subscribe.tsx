@@ -84,7 +84,7 @@ className="subscribe-form"
 >
 <input
 type="email"
-name="email"
+name="email_address"
 placeholder="Your email address"
 aria-label="Email address"
 autoComplete="email"
