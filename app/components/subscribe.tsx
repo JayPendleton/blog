@@ -66,9 +66,9 @@ aria-label="Close subscription form"
 THE NEWSLETTER
 </span> */}
 
-<h2 id="subscribe-title">
+<h3 id="subscribe-title">
 Stay curious.
-</h2>
+</h3>
 
 <p className="subscribe-description">
 Receive an email whenever I publish
@@ -78,8 +78,8 @@ a new article.
 <form
 action="https://api.follow.it/subscription-form/j1.eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwia2lkIjoiazEifQ..Qs-Wx9SLNZGhj0r8.JGA8Dr2IudX1CimhOJP0ouEzZoQTGQPPfXMcsxfTwXLUdHBUR-mcVMK-DNGbQX-sJwEGbgRhTXjNzHaJ.2YzRGiXHPXPAOdRHlYNJtA/8"
 method="post"
-target="subscription-frame"
-onSubmit={handleSubmit}
+// target="subscription-frame"
+// onSubmit={handleSubmit}
 className="subscribe-form"
 >
 <input
