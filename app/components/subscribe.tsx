@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import type { FormEvent } from "react";
 import "./subscribe.css";
 
 export default function Subscribe() {
@@ -8,9 +9,12 @@ const dialogRef = useRef<HTMLDialogElement>(null);
 
 const [email, setEmail] = useState("");
 const [submitted, setSubmitted] = useState(false);
+const [loading, setLoading] = useState(false);
+const [error, setError] = useState("");
 
 const openModal = () => {
 setSubmitted(false);
+setError("");
 dialogRef.current?.showModal();
 };
 
@@ -18,14 +22,49 @@ const closeModal = () => {
 dialogRef.current?.close();
 };
 
-const handleSubmit = () => {
+const handleSubmit = async (
+e: FormEvent<HTMLFormElement>
+) => {
+e.preventDefault();
+
+if (loading) return;
+
+setLoading(true);
+setError("");
+
+try {
+const response = await fetch("/api/subscribe", {
+method: "POST",
+headers: {
+"Content-Type": "application/json",
+},
+body: JSON.stringify({ email }),
+});
+
+const data = await response.json();
+
+if (!response.ok || !data.success) {
+throw new Error(
+data.error || "Unable to subscribe."
+);
+}
+
+setEmail("");
 closeModal();
 setSubmitted(true);
+} catch (err) {
+setError(
+err instanceof Error
+? err.message
+: "Something went wrong. Please try again."
+);
+} finally {
+setLoading(false);
+}
 };
 
 return (
 <div className="subscribe-wrapper">
-
 <button
 type="button"
 className="subscribe-trigger"
@@ -52,7 +91,6 @@ closeModal();
 }}
 >
 <div className="subscribe-modal-content">
-
 <button
 type="button"
 className="subscribe-close"
@@ -61,10 +99,6 @@ aria-label="Close subscription form"
 >
 ×
 </button>
-
-{/* <span className="subscribe-label">
-THE NEWSLETTER
-</span> */}
 
 <h3 id="subscribe-title">
 Stay curious.
@@ -76,9 +110,6 @@ a new article.
 </p>
 
 <form
-action="https://api.follow.it/subscription-form/j1.eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwia2lkIjoiazEifQ..Qs-Wx9SLNZGhj0r8.JGA8Dr2IudX1CimhOJP0ouEzZoQTGQPPfXMcsxfTwXLUdHBUR-mcVMK-DNGbQX-sJwEGbgRhTXjNzHaJ.2YzRGiXHPXPAOdRHlYNJtA/8"
-method="post"
-target="subscription-frame"
 onSubmit={handleSubmit}
 className="subscribe-form"
 >
@@ -91,29 +122,29 @@ autoComplete="email"
 value={email}
 onChange={(e) => setEmail(e.target.value)}
 required
+disabled={loading}
 />
 
 <button
 type="submit"
 className="subscribe-submit"
+disabled={loading}
 >
-Subscribe
+{loading ? "Subscribing..." : "Subscribe"}
 </button>
 </form>
+
+{error && (
+<p className="subscribe-error" role="alert">
+{error}
+</p>
+)}
 
 <small className="subscribe-note">
 No spam. Unsubscribe at any time.
 </small>
-
 </div>
 </dialog>
-
-<iframe
-name="subscription-frame"
-title="Subscription response"
-hidden
-/>
-
 </div>
 );
 }
