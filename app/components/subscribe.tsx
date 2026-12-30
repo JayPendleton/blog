@@ -78,13 +78,13 @@ a new article.
 <form
 action="https://api.follow.it/subscription-form/j1.eyJhbGciOiJkaXIiLCJlbmMiOiJBMjU2R0NNIiwia2lkIjoiazEifQ..Qs-Wx9SLNZGhj0r8.JGA8Dr2IudX1CimhOJP0ouEzZoQTGQPPfXMcsxfTwXLUdHBUR-mcVMK-DNGbQX-sJwEGbgRhTXjNzHaJ.2YzRGiXHPXPAOdRHlYNJtA/8"
 method="post"
-// target="subscription-frame"
-// onSubmit={handleSubmit}
+target="subscription-frame"
+onSubmit={handleSubmit}
 className="subscribe-form"
 >
 <input
 type="email"
-name="email_address"
+name="email"
 placeholder="Your email address"
 aria-label="Email address"
 autoComplete="email"
@@ -108,11 +108,11 @@ No spam. Unsubscribe at any time.
 </div>
 </dialog>
 
-<iframe
+{/* <iframe
 name="subscription-frame"
 title="Subscription response"
 hidden
-/>
+/> */}
 
 </div>
 );
