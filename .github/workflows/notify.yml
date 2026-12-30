@@ -1,0 +1,33 @@
+name: Blog Email Notifications
+
+on:
+deployment_status:
+workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+group: blog-notifications
+cancel-in-progress: false
+
+jobs:
+notify:
+if: |
+github.event_name == 'workflow_dispatch' ||
+(
+github.event.deployment_status.state == 'success' &&
+github.event.deployment.environment == 'Production'
+)
+
+runs-on: ubuntu-latest
+
+steps:
+- name: Send new blog notifications
+env:
+NOTIFY_SECRET: ${{ secrets.NOTIFY_SECRET }}
+run: |
+curl --fail-with-body --silent --show-error \
+--max-time 90 \
+-X POST \
+"https://www.jaypendletons.com/api/notify" \
+-H "Authorization: Bearer $NOTIFY_SECRET"
