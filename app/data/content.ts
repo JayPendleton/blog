@@ -8,14 +8,14 @@ export type ContentItem = {
 
 export const content: ContentItem[] = [
 
-  {
-    slug: "test-blog-2",
-    title: "test",
-    year: "Dec 30th, 2026",
-    section: "blog",
-    description:
-      "Our observable behavior does not always reflect what we value.",
-      },
+  // {
+  //   slug: "test-blog-2",
+  //   title: "test",
+  //   year: "Dec 30th, 2026",
+  //   section: "blog",
+  //   description:
+  //     "Our observable behavior does not always reflect what we value.",
+  //     },
   {
     slug: "instagram-is-not-for-you",
     title: "IG Part 1: Instagram Is Not for You",
