@@ -39,6 +39,6 @@ status: 404,
 }
 
 return NextResponse.redirect(
-new URL("/subscribed", request.url)
+new URL("/subscribed_confirmed", request.url)
 );
 }
