@@ -2,6 +2,7 @@ import Link from "next/link";
 import { content, sections } from "./data/content";
 import { FaInstagram } from "react-icons/fa";
 import "./globals.css";
+import Subscribe from "./components/subscribe";
 
 function SectionIndex({
   id,
@@ -58,10 +59,13 @@ export default function HomePage() {
             If something here resonates, I hope it helps you think more clearly about your <u>own</u> path.
             {/* Essays, projects, and notes on personal operating systems,
             agentic software, product taste, and daily execution. */}
-          </p>
+          </p> 
+          
+          <div className="home-subscribe">
+<Subscribe />
         </div>
-
-        
+        </div>
+       
       </section>
 
 

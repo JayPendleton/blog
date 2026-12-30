@@ -180,3 +180,34 @@ transform: translateY(0);
 animation: none;
 }
 }
+
+.home-subscribe {
+margin-top: 28px;
+text-align: left;
+}
+
+.home-subscribe .subscribe-wrapper {
+margin: 0;
+text-align: left;
+}
+
+.home-subscribe .subscribe-trigger {
+background: #4924ff;
+color: #ffffff;
+border: none;
+padding: 2px 30px;
+font-family: inherit;
+transition: all 0.2s ease;
+}
+
+.home-subscribe .subscribe-trigger:hover {
+background: #00FF41;
+color: #fff;
+}
+
+.home-subscribe > p {
+font-size: 13px;
+letter-spacing: normal;
+margin-top: 10px;
+opacity: 0.65;
+}
