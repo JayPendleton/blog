@@ -31,7 +31,7 @@ type="button"
 className="subscribe-trigger"
 onClick={openModal}
 >
-Subscribe ↗
+<u>Subscribe</u>
 </button>
 
 {submitted && (
