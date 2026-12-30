@@ -12,10 +12,12 @@ weight: ["300", "400", "500", "600", "700"],
 export const metadata: Metadata = {
 title: "Jay P",
 description: "Blog, projects, systems, and notes by Jay P.",
+other: {"follow.it-verification-code" :"rJL3QZDHSGC82dMCP3PQ"},
 alternates: {
 types: {
 "application/rss+xml": "/rss.xml",
 },
+
 },
 };
 
