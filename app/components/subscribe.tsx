@@ -19,8 +19,8 @@ dialogRef.current?.close();
 };
 
 const handleSubmit = () => {
-setSubmitted(true);
 closeModal();
+setSubmitted(true);
 };
 
 return (
@@ -108,11 +108,11 @@ No spam. Unsubscribe at any time.
 </div>
 </dialog>
 
-{/* <iframe
+<iframe
 name="subscription-frame"
 title="Subscription response"
 hidden
-/> */}
+/>
 
 </div>
 );
